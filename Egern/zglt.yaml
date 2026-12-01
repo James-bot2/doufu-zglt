@@ -1,5 +1,5 @@
 name: 中国联通仪表盘
-description: "中国联通话费、语音、流量小组件｜简洁白卡 UI｜专属/通用/其它三分类显示（doufu 改版，面板样式参考 iBL3ND）"
+description: "中国联通话费、语音、流量小组件｜Dash 仪表盘 UI（Aswoth ChinaLT 版式）｜剩余流量=通用、其他流量=专属（doufu 改版）"
 author: iBL3ND
 icon: https://iili.io/nEuB6Jt.png
 
@@ -58,7 +58,7 @@ compat_arguments_schema:
       - 'false'
   cuBgImage:
     name: 小组件背景图
-    description: 主/小尺寸小组件使用动漫背景图（关闭则恢复纯白卡片）
+    description: 小尺寸小组件使用动漫背景图（关闭则恢复纯白卡片）；中号为 Dash 仪表盘透明玻璃，不用背景图
     default_value: 'true'
     options:
       - 'true'
